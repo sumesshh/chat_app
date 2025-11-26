@@ -1,0 +1,18 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# Android
+android/app/local.properties
+**/generated/
+**/intermediates/
+
+# iOS
+Pods/
+Flutter/
+
+# IDE
+.vscode/
+.idea/
